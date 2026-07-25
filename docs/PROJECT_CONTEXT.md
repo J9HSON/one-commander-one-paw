@@ -84,4 +84,6 @@ Runtime assets must be provisioned locally. The macOS native app is rebuilt from
   - no files larger than 5 MiB, committed credentials, local absolute paths,
     nested Git repositories, unresolved Git LFS pointers or generated
     dependency/cache directories found.
-- Remaining handoff action: create the initial Git commit and push `main`.
+- Initial code snapshot committed as `6a466c7` and pushed to the destination
+  repository on branch `main`; this documentation update records the completed
+  handoff.
