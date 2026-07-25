@@ -1,0 +1,76 @@
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and local runtime configuration
+.env
+**/.env
+!**/.env.example
+.mcp.json
+*.pem
+*.key
+*.p12
+
+# Python
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+npm-debug.log*
+
+# Native build output
+build/
+target/
+*.app/
+*.dSYM/
+
+# DimOS runtime output
+logs/
+recordings/
+results/
+assets/output/
+assets/model-cache/
+assets/saved_maps/
+*.log
+*.rrd
+*.speedscope.json
+
+# Databases, maps, replay recordings, and local state
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mcap
+*.pcap
+*.pc2.lcm
+*.pickle
+*.pkl
+
+# Model weights are downloaded or provisioned outside Git
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.engine
+*.glb
+*.gltf
