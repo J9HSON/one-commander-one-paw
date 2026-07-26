@@ -15,6 +15,33 @@ Only one process may own the Go2 WebRTC connection and the DimOS robot-control
 ports. The DimOS Native hardware mode and the friend `dimos-dog-mcp` product
 Runtime are alternative launch paths, not processes that may run together.
 
+## Product direction
+
+The repository is now publicly framed as an embodied care-agent prototype for
+bedridden older adults, post-operative recovery users and people with limited
+mobility. The robot is expected to go and look, find a person or object,
+confirm a situation and relay the result when the user cannot physically do so.
+
+The intended loop is:
+
+`ring or computer input -> Agent intent/risk classification -> DimOS mapping,
+navigation and avoidance -> Go2 on-site observation or messenger task -> user
+and caregiver feedback`.
+
+Human operators retain final authority over privacy, physical contact, medical
+judgement and emergency response. The current prototype must not be described
+as a medical device or as unattended home care. Ring control is a target input,
+while the current stable ingress remains computer text or the Gateway webhook.
+Controlled waypoint navigation and basic tasks were demonstrated in earlier
+staged hardware tests, but the published checkout still needs a fresh full
+hardware regression. Dynamic person tracking, sustained observation,
+complex-environment relocalization, reliable image-to-3D spatial grounding and
+the complete care-notification loop remain development gaps.
+
+The first commercial hypothesis is a service for post-operative home-recovery
+providers: robot short-term rental, in-home deployment and integration with an
+existing caregiver-response workflow.
+
 ## Repository policy
 
 Committed:
@@ -60,6 +87,20 @@ Runtime assets must be provisioned locally. The macOS native app is rebuilt from
 4. Perform S2-R1 with one Runtime and fresh odometry/map evidence.
 
 ## Recent task log
+
+### 2026-07-26 — Product positioning and honest capability boundary
+
+- Added the care-agent role, target users and customer hypothesis to the root
+  README.
+- Documented the ring/computer-to-Agent-to-DimOS-to-Go2 loop and the required
+  human decision boundary.
+- Separated reused DimOS mapping/navigation/avoidance capabilities from the
+  custom Pi Agent task, notification and completion logic.
+- Recorded the team's non-robotics background and the unresolved spatial
+  grounding problem behind visual-model integration.
+- Kept current capability claims bounded to controlled waypoint navigation and
+  basic tasks; dynamic tracking, sustained observation, relocalization and
+  unattended care remain explicitly unproven.
 
 ### 2026-07-25 — Clean monorepo handoff
 
