@@ -38,9 +38,20 @@ hardware regression. Dynamic person tracking, sustained observation,
 complex-environment relocalization, reliable image-to-3D spatial grounding and
 the complete care-notification loop remain development gaps.
 
-The first commercial hypothesis is a service for post-operative home-recovery
-providers: robot short-term rental, in-home deployment and integration with an
-existing caregiver-response workflow.
+The first buyer hypothesis is a younger family member who has an older adult at
+home. The buyer deploys the robot for an older relative who lives alone, spends
+part of the day alone or has limited mobility. The target product should
+proactively look for emergency indicators such as a fall, a call for help,
+prolonged non-response or unusual inactivity, then return scene, location and
+robot-state evidence to the family or a designated caregiver. This is a product
+goal, not a currently validated medical or security capability, and it must not
+be presented as the household's only emergency-alert channel.
+
+An adjacent opportunity is assisted outdoor livestreaming and remote life
+sharing for older adults, with the robot acting as a mobile camera and
+first-person presence. Outdoor person following, terrain safety, endurance,
+network reliability and public privacy remain prerequisites rather than proven
+capabilities.
 
 ## Repository policy
 
@@ -87,6 +98,15 @@ Runtime assets must be provisioned locally. The macOS native app is rebuilt from
 4. Perform S2-R1 with one Runtime and fresh odometry/map evidence.
 
 ## Recent task log
+
+### 2026-07-26 — Buyer hypothesis refined
+
+- Replaced post-operative recovery providers with younger family members who
+  purchase the robot for an older relative at home.
+- Defined proactive emergency-indicator recognition and timely family feedback
+  as the primary target value while keeping it explicitly unvalidated.
+- Added older-adult outdoor livestreaming as an adjacent opportunity, with
+  following, terrain, endurance, network and privacy constraints recorded.
 
 ### 2026-07-26 — Product positioning and honest capability boundary
 
